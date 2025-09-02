@@ -9,6 +9,7 @@
     <?php
         echo "Aprendiendo a solucionar conflictos";
         echo "Hola Alejo";
+        echo "Bienvenido";
     ?>
     
 </body>
