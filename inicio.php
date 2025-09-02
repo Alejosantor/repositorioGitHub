@@ -7,6 +7,7 @@
 </head>
 <body>
     <?php
+        echo "Aprendiendo a solucionar conflictos";
         echo "Hola Alejo";
     ?>
     
